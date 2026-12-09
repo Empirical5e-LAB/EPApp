@@ -1,6 +1,6 @@
 # =============================================================================
 # EPApp: Experimental Phenomenological Analysis app
-# Shiny interface for Stage 5 (Interjudge Agreement Analysis) of Experimental
+# Shiny interface for Stage 5 (Inter-Analyst Agreement and Targeted Triangulation) of Experimental
 # Phenomenological Analysis.
 #
 #   Tab 1 - Protocol: upload the codebook and the assignment of interviews to

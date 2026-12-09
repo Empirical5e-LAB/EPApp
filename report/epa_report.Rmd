@@ -114,7 +114,7 @@ formative_summary <- function(dyad) {
 
 **Project:** `r protocol$project`. **Report generated:** `r format(Sys.time(), "%Y-%m-%d %H:%M")`.
 
-This report carries out **Stage 5 (Interjudge Agreement Analysis)** of the Analytic Cycle II. In Analytic Cycle I, the working structure was constructed and intersubjectively stabilized; in Analytic Cycle II, it guided the independent, participant-by-participant analysis of the corpus in ATLAS.ti (Stage 4), with each interview analyzed independently by a dyad or a triad of researchers. From the researchers' exports and the study protocol, the report:
+This report carries out **Stage 5 (Inter-Analyst Agreement and Targeted Triangulation)** of the Analytic Cycle II. In Analytic Cycle I, the working structure was constructed and intersubjectively stabilized; in Analytic Cycle II, it guided the independent, participant-by-participant analysis of the corpus in ATLAS.ti (Stage 4), with each interview analyzed independently by a dyad or a triad of researchers. From the researchers' exports and the study protocol, the report:
 
 * **Step 5.1.** builds the coding matrices according to the diachronic-synchronic organization of the working structure (temporal phases, synchronic categories and experiential structures);
 * **Step 5.2.** lists, for each coding group (dyad or triad), every coded element and whether all its researchers agreed on it, so that disagreements can be traced back to ATLAS.ti and discussed (formative use of agreement);

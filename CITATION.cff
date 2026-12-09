@@ -3,6 +3,8 @@ message: "If you use this app, please cite it as below."
 title: "EPApp: triangulation and inter-analyst agreement for Experimental Phenomenological Analysis"
 type: software
 license: MIT
+repository-code: "https://github.com/Empirical5e-LAB/EPApp"
+url: "https://github.com/Empirical5e-LAB/EPApp"
 authors:
   - family-names: Troncoso
     given-names: Alejandro

@@ -58,8 +58,8 @@ Tables can be filtered by dimension and downloaded as CSV.
 **In R, directly from GitHub.** No download is needed; R runs the current version of the repository:
 
 ```r
-source("https://raw.githubusercontent.com/alejandrotroncoso/EPApp/main/install_packages.R")  # once
-shiny::runGitHub("EPApp", "alejandrotroncoso")
+source("https://raw.githubusercontent.com/Empirical5e-LAB/EPApp/main/install_packages.R")  # once
+shiny::runGitHub("EPApp", "Empirical5e-LAB")
 ```
 
 **In R, from a local copy.** Download the repository (*Code → Download ZIP*) or clone it, then:
@@ -101,7 +101,7 @@ The ATLAS.ti exports contain neither the text of the interviews nor the quotatio
 
 ### Authors and citation
 
-Alejandro Troncoso, Antonia Zepeda and David Martínez-Pernía.
+Alejandro Troncoso, Antonia Zepeda and David Martínez-Pernía. EPApp was developed by Alejandro Troncoso and is maintained by the [Empirical5e-LAB](https://github.com/Empirical5e-LAB).
 
 If you use this app, please cite the article: [REFERENCE OF THE ARTICLE].
 

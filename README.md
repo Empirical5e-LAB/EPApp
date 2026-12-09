@@ -101,7 +101,7 @@ The ATLAS.ti exports contain neither the text of the interviews nor the quotatio
 
 ### Authors and citation
 
-Alejandro Troncoso, Antonia Zepeda and David Martínez-Pernía. EPApp was developed by Alejandro Troncoso and is maintained by the [Empirical5e-LAB](https://github.com/Empirical5e-LAB).
+Alejandro Troncoso, Antonia Zepeda and David Martínez-Pernía
 
 If you use this app, please cite the article: [REFERENCE OF THE ARTICLE].
 
